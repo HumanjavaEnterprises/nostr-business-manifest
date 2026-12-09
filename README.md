@@ -130,3 +130,10 @@ Two parts, licensed separately (see [`LICENSE`](./LICENSE)):
   than **USD $1M** annual gross revenue; organizations at or above $1M may use it provided
   they credit **Humanjava Enterprises Inc.** and reference this repository
   (`nostr-business-manifest`) as the source of the methods.
+
+
+---
+
+## Support
+
+☕ If this project saved you time or taught you something, you can [buy me a coffee](https://buymeacoffee.com/vveerrgg). Built and shared freely by [@vveerrgg](https://github.com/vveerrgg).
