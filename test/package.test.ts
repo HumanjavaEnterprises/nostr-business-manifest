@@ -34,7 +34,7 @@ describe('package.json license', () => {
 
 describe('package.json hygiene', () => {
   it('declares engines, sideEffects and ships no source maps', () => {
-    expect(pkg.engines?.node).toBe('>=20');
+    expect(pkg.engines?.node).toBe('>=22.12.0');
     expect(pkg.sideEffects).toBe(false);
     expect(pkg.files).toContain('!dist/**/*.map');
   });

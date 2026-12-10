@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Fixes from the 2026-11-10 package review.
 
 ### Breaking
+- **Node.js 22.12 or newer is required** (`engines`). Node 20 is past end of life. CI now runs on Node 22, 24 and 26.
 
 - **`verifyManifest` is strict.** It now returns `valid: false` unless the event is kind `30078`, carries
   exactly one non-empty `d` tag, has 64/64/128 lowercase-hex `id`/`pubkey`/`sig`, integer `kind`/`created_at`,
