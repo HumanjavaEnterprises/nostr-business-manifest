@@ -1,7 +1,7 @@
 /**
  * Low-level Nostr primitives, built directly on the audited stack
- * (`@noble/curves` schnorr, `@noble/hashes` sha256, `@scure/base` bech32/hex) —
- * no `nostr-tools` dependency.
+ * (`@noble/curves` schnorr, `@noble/hashes` sha256, `@scure/base` bech32/hex),
+ * with no other Nostr library as a dependency.
  *
  * This module provides: bech32 `npub` encode/decode, private-key ingestion
  * (`nsec`-bech32 or 64-char hex) for the signer, and the NIP-01 event-id

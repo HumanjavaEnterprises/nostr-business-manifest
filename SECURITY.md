@@ -34,8 +34,8 @@ We release patches for security vulnerabilities. Which versions are eligible for
 ## Audited stack
 
 Runtime dependencies are limited to the audited, zero-transitive set, pinned exact: `@noble/curves`
-(schnorr / BIP340), `@noble/hashes` (sha256), and `@scure/base` (bech32 / hex). There is no `nostr-tools`
-dependency — the NIP-01 event id and schnorr operations are built directly on `@noble`. `nostr-zpub-utils`
+(schnorr / BIP340), `@noble/hashes` (sha256), and `@scure/base` (bech32 / hex). There is no other Nostr library
+in the dependency tree: the NIP-01 event id and schnorr operations are built directly on `@noble`. `nostr-zpub-utils`
 is an optional peer used only by `bindEntity`.
 
 ## Reporting a Vulnerability
